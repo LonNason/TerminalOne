@@ -1,3 +1,6 @@
+## First reminder for next work session
+Before starting backend development, remind the owner that he wants to review some features on Trulos.com for possible inspiration for Terminal One.
+
 # Later session checkpoint — December 12, 2026 (supersedes earlier registration next steps)
 
 ## Completed this session
