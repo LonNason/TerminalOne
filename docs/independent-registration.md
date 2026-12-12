@@ -3,7 +3,7 @@
 Agreed December 12, 2026.
 
 ## Application
-Both account types require first name, last name, company name, USDOT number, business ZIP code, phone number and email address. Only brokers are asked for MC number; it is mandatory for brokers. Carrier MC identifiers may be resolved from FMCSA when applicable. Do not autofill company data from the lookup. Collect direct applicant contact details before verification; they may differ from the company contact on file. Email serves as proposed login identifier.
+Both account types require first name, last name, company name, business ZIP code, phone number and email address. Carrier registration requires USDOT number only; no MC field. Broker registration requires MC number only; no USDOT field for now. Resolve associated identifiers from FMCSA when available; confirm appropriate operating authority regardless of lookup identifier. Do not autofill company data from the lookup. Collect direct applicant contact details before verification; they may differ from the company contact on file. Email serves as proposed login identifier.
 
 ## Verification and approval
 Use current authorized FMCSA records to compare submitted company details and confirm appropriate operating eligibility/authority. Normalize harmless formatting differences. Verify control of a registered contact method or use an approved manual identity review; public record matching alone does not prove authorization to represent a company. Rate-limit repeated verification attempts. Do not disclose correct values or mismatched fields to applicants. Periodically recheck required authority; suspend affected privileges upon confirmed loss of eligibility. Distinguish unavailable/stale records from confirmed adverse status.
