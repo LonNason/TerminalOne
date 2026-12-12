@@ -1,3 +1,22 @@
+# Later session checkpoint — December 12, 2026 (supersedes earlier registration next steps)
+
+## Completed this session
+- Independent Carrier and Broker registration interfaces implemented in static HTML/CSS/JS, with conditional required fields.
+- Both require first and last name, company name, business ZIP, direct phone and email. Carrier requires USDOT only; Broker requires MC only. Do not display MC for carriers or USDOT for brokers for now.
+- Applicants supply company information themselves; do not autofill from public FMCSA records. Direct applicant contact details may differ from registered company contact details.
+- Proposed backend compares submitted details to FMCSA records, confirms appropriate operating authority, verifies control of a registered contact method, rate-limits attempts, and routes discrepancies to staff without exposing mismatched fields. Recurring authority checks required.
+- Pending review message implemented as a simulation; membership support email remains a placeholder. No application is actually submitted, saved or forwarded.
+- Independent carrier pays after successful verification, before activation. Broker receives free membership after verification, optional paid browsing upgrade. Bridgeway complimentary membership after authorized TILT verification; existing interface preserved.
+- Registration requirements recorded in docs/independent-registration.md. Bridgeway requirements in docs/bridgeway-eligibility.md.
+- Latest registration preview: https://lonnason.github.io/TerminalOne-Preview/register.html?v=7. Registration changes committed in both development repositories; deployment not independently confirmed. Original main untouched.
+
+## Resume here
+Discuss backend architecture and FMCSA integration approach before writing backend code. No backend API code, live FMCSA/TILT connection, API credentials, database, secure login, email verification, payment processing or administrative portal has been implemented. Confirm actual API fields/limits and current identifier formats (including possible USDOT suffixes) before production validation. Decide secure hosting, authentication and data model; avoid public repository secrets or personal data. The current registration interface is simulation only. No additional development expenditure reported.
+
+Owner ended session due to fatigue; do not make further code changes at this checkpoint.
+
+---
+
 # Terminal One — development checkpoint, December 12, 2026
 
 ## Resume here
